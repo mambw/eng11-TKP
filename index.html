@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cambodia-rice-gold">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingdom of Cambodia · English 11</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" id="theme-link" href="assets/themes/cambodia-rice-gold.css">
+<link rel="stylesheet" href="assets/animations/animations.css">
+<link rel="stylesheet" href="assets/cambodia-fx.css">
+<style>
+  .hero-badge-pill {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 11px 24px; border-radius: 999px;
+    background: rgba(28, 18, 6, 0.78);
+    border: 1.5px solid rgba(246, 206, 108, 0.72);
+    color: #ffefc2; font-family: 'JetBrains Mono', monospace;
+    font-size: 16px; font-weight: 700;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  }
+  .rice-dot {
+    width: 11px; height: 11px; border-radius: 50%;
+    background: #f5cb5c; box-shadow: 0 0 14px #f5cb5c;
+  }
+  .slide-content-wrap {
+    position: relative;
+    z-index: 6;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .split-layout {
+    display: grid;
+    grid-template-columns: 0.96fr 1.24fr;
+    gap: 28px;
+    align-items: center;
+    height: 100%;
+    padding-top: 16px;
+  }
+  .split-layout.text-right {
+    grid-template-columns: 1.22fr 0.98fr;
+  }
+  .collage-stage {
+    position: relative;
+    width: 100%;
+    height: 920px;
+  }
+  .info-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .stat-mega {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 124px;
+    line-height: 0.92;
+    letter-spacing: -0.03em;
+    background: linear-gradient(125deg, #6e3d05 0%, #c67c11 45%, #e6a82e 72%, #9a3314 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 10px rgba(80, 45, 5, 0.18));
+  }
+  .grain-svg {
+    position: absolute;
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0.42;
+  }
+</style>
+</head>
+<body>
+<div class="deck">
+
+  <!-- ==================== SLIDE 1: COVER ==================== -->
+  <section class="slide" data-title="Cover · Kingdom of Cambodia">
+    <img class="bg-photo slow-pan" src="images/bg_angkor_sunrise.jpg" alt="Angkor Wat at sunrise">
+    <div class="bg-grad bg-grad-dawn"></div>
+    <div class="bg-texture"></div>
+
+    <div class="morph-sun-orb" data-morph-id="sun-orb" style="width:620px;height:620px;right:110px;top:40px;"></div>
+    <div class="morph-ribbon" data-morph-id="rice-ribbon" style="width:760px;height:96px;left:-120px;bottom:110px;transform:rotate(-7deg);"></div>
+
+    <!-- Giant Dimensional Text Behind Subject ("chữ chìm sau người") -->
+    <div class="behind-text gold-tint anim-curtain-up" data-anim="curtain-up"
+         style="font-size:336px;left:54px;top:115px;letter-spacing:-0.045em;">
+      CAMBODIA
+    </div>
+
+    <!-- Full-Height AI-Separated Apsara Dancer in FRONT of CAMBODIA -->
+    <img class="subject-front anim-rise-in" data-anim="rise-in"
+         src="images/cutouts/apsara_cutout.png"
+         alt="Cambodian Apsara dancer"
+         style="height:1055px;width:auto;right:-10px;bottom:0;">
+
+    <div class="behind-text-echo" style="font-size:336px;left:54px;top:115px;letter-spacing:-0.045em;">
+      CAMBODIA
+    </div>
+
+    <!-- Large Torn-Paper Collage Cluster (Left Bottom) -->
+    <div class="collage-item torn-scrap anim-fade-up" data-anim="fade-up"
+         style="position:absolute;left:56px;bottom:74px;width:500px;transform:rotate(-3.5deg);z-index:7;">
+      <div class="washi-tape green" style="top:-16px;left:42px;transform:rotate(-11deg);"></div>
+      <img src="images/torn/rice_golden_torn.png" alt="Golden rice fields in Cambodia">
+    </div>
+
+    <div class="collage-item torn-scrap anim-zoom-pop" data-anim="zoom-pop"
+         style="position:absolute;left:480px;bottom:92px;width:360px;transform:rotate(4.5deg);z-index:8;">
+      <div class="washi-tape" style="top:-14px;right:26px;transform:rotate(14deg);"></div>
+      <img src="images/torn/flag_torn.png" alt="Flag of Cambodia">
+    </div>
+
+    <!-- Foreground Cover Typography -->
+    <div class="slide-content-wrap" style="justify-content:flex-start;padding-top:24px;">
+      <div style="max-width:960px;">
+        <div class="hero-badge-pill anim-fade-down" data-anim="fade-down">
+          <span class="rice-dot"></span>
+          <span>English 11 · Country Presentation</span>
+        </div>
+        <h1 class="slide-title-hero anim-curtain-up" data-anim="curtain-up" style="font-size:116px;margin-top:300px;line-height:0.98;">
+          Kingdom of<br>
+          <span class="title-accent-wrap">
+            <span class="gold-foil">Cambodia</span>
+            <svg class="title-brush-svg anim-path-draw" viewBox="0 0 420 22" preserveAspectRatio="none">
+              <path d="M4 14 Q140 2 280 12 T416 8" fill="none" stroke="#f5cb5c" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h1>
+      </div>
+    </div>
+
+    <svg class="grain-svg anim-path-draw" width="280" height="280" viewBox="0 0 200 200" style="right:28px;top:24px;">
+      <path d="M100 185 C100 120 115 70 155 25" fill="none" stroke="#f6d57a" stroke-width="2.5"/>
+      <path d="M112 125 C92 108 82 95 76 80 M120 105 C140 94 156 90 170 92 M130 82 C110 66 102 52 98 38 M142 60 C160 52 174 50 186 52" fill="none" stroke="#f6d57a" stroke-width="2.2"/>
+    </svg>
+
+    <div class="deck-header"><span>Kingdom of Cambodia</span><span>English 11</span></div>
+    <div class="deck-footer"><span>Use ← → or Swipe · Press O for Overview</span><span class="slide-number" data-current="1" data-total="7"></span></div>
+  </section>
+
+
+  <!-- ==================== SLIDE 2: 1. GENERAL INFORMATION ==================== -->
+  <section class="slide" data-title="1. General Information">
+    <img class="bg-photo slow-pan" src="images/bg_rice_golden.jpg" alt="Cambodia golden rice paddies">
+    <div class="bg-grad bg-grad-paddy"></div>
+    <div class="bg-texture"></div>
+
+    <div class="morph-sun-orb" data-morph-id="sun-orb" style="width:520px;height:520px;left:40px;top:-90px;"></div>
+    <div class="morph-ribbon" data-morph-id="rice-ribbon" style="width:620px;height:72px;right:54px;top:46px;transform:rotate(2deg);"></div>
+
+    <div class="slide-content-wrap">
+      <div class="split-layout">
+        <!-- Left: Large Readable Cards -->
+        <div class="info-stack" style="gap:20px;">
+          <div>
+            <div class="section-pill anim-fade-down" data-anim="fade-down">Part 01</div>
+            <h2 class="slide-title-hero anim-curtain-up" data-anim="curtain-up" style="font-size:82px;">
+              1. General<br>
+              <span class="title-accent-wrap">
+                <span class="gold-foil">Information</span>
+                <svg class="title-brush-svg anim-path-draw" viewBox="0 0 420 22" preserveAspectRatio="none">
+                  <path d="M4 14 Q140 2 280 12 T416 8" fill="none" stroke="#f5cb5c" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h2>
+          </div>
+
+          <div class="info-stack anim-stagger-list" data-anim="stagger-list" style="gap:18px;margin-top:8px;">
+            <div class="cambodia-card">
+              <div class="info-label">Official name</div>
+              <div class="info-value">Kingdom of Cambodia.</div>
+            </div>
+            <div class="cambodia-card">
+              <div class="info-label">Capital</div>
+              <div class="info-value">Phnom Penh.</div>
+            </div>
+            <div class="cambodia-card">
+              <div class="info-label">Currency</div>
+              <div class="info-value">Cambodian Riel.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Full-Size 4-Image Collage -->
+        <div class="collage-stage">
+          <!-- Image 1: Large AI-separated Royal Palace cutout -->
+          <div class="collage-item torn-cutout float-gentle anim-rise-in" data-anim="rise-in"
+               style="position:absolute;right:-20px;top:-14px;width:680px;--rot:1.5deg;z-index:4;">
+            <img src="images/torn/palace_pavilion_torn.png" alt="Royal Palace Phnom Penh cutout">
+          </div>
+
+          <!-- Image 2: Large Torn Phnom Penh Skyline -->
+          <div class="collage-item torn-scrap anim-fade-left" data-anim="fade-left"
+               style="position:absolute;left:-10px;top:240px;width:540px;transform:rotate(-3.5deg);z-index:3;">
+            <div class="washi-tape green" style="top:-15px;left:180px;transform:rotate(5deg);"></div>
+            <img src="images/torn/phnom_penh_skyline_torn.png" alt="Phnom Penh skyline">
+          </div>
+
+          <!-- Image 3: Large Torn 50,000 Riel Banknote -->
+          <div class="collage-item torn-scrap anim-parallax-tilt anim-card-flip-3d" data-anim="card-flip-3d"
+               style="position:absolute;right:0;bottom:22px;width:540px;transform:rotate(3deg);z-index:6;">
+            <div class="washi-tape terracotta" style="top:-14px;right:56px;transform:rotate(-13deg);"></div>
+            <img src="images/torn/riel_50000_torn.png" alt="Cambodian 50,000 Riel banknote">
+          </div>
+
+          <!-- Image 4: Large Riel Heritage Stamp -->
+          <div class="collage-item stamp-frame anim-shimmer-sweep anim-zoom-pop" data-anim="zoom-pop"
+               style="position:absolute;left:14px;bottom:14px;width:440px;height:265px;transform:rotate(-5deg);z-index:5;overflow:hidden;">
+            <img src="images/riel_heritage.jpg" alt="Cambodian Riel currency" style="transform:scale(1.16);">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-header"><span>1. General Information</span><span>Kingdom of Cambodia</span></div>
+    <div class="deck-footer"><span>Official Name · Capital · Currency</span><span class="slide-number" data-current="2" data-total="7"></span></div>
+  </section>
+
+
+  <!-- ==================== SLIDE 3: NATIONAL SYMBOLS ==================== -->
+  <section class="slide" data-title="1. General Information · Symbols">
+    <img class="bg-photo slow-pan" src="images/palace_phnom_penh.jpg" alt="Royal Palace Cambodia">
+    <div class="bg-grad bg-grad-saffron"></div>
+    <div class="bg-texture"></div>
+
+    <div class="morph-sun-orb" data-morph-id="sun-orb" style="width:540px;height:540px;right:80px;bottom:-80px;"></div>
+    <div class="morph-ribbon" data-morph-id="rice-ribbon" style="width:600px;height:76px;left:54px;top:46px;transform:rotate(-1.5deg);"></div>
+
+    <div class="slide-content-wrap">
+      <div class="split-layout text-right">
+        <!-- Left: Large 3-Image Collage -->
+        <div class="collage-stage">
+          <!-- Image 1: Large Khmer Lotus Arch Angkor Wat -->
+          <div class="collage-item khmer-arch-frame anim-spotlight" data-anim="spotlight"
+               style="position:absolute;left:-8px;top:16px;width:415px;height:530px;z-index:3;">
+            <img src="images/bg_angkor_reflection.jpg" alt="Angkor Wat reflection">
+          </div>
+
+          <!-- Image 2: Large Torn Flag of Cambodia -->
+          <div class="collage-item torn-scrap anim-shimmer-sweep anim-fade-right" data-anim="fade-right"
+               style="position:absolute;right:14px;top:32px;width:545px;transform:rotate(3deg);z-index:5;">
+            <div class="washi-tape" style="top:-14px;left:50px;transform:rotate(-10deg);"></div>
+            <img src="images/torn/flag_torn.png" alt="Flag of Cambodia">
+          </div>
+
+          <!-- Image 3: Large AI-separated Kouprey Cutout -->
+          <div class="collage-item torn-cutout float-gentle anim-zoom-pop" data-anim="zoom-pop"
+               style="position:absolute;left:110px;bottom:-12px;width:745px;--rot:-1.5deg;z-index:7;">
+            <img src="images/torn/kouprey_torn.png" alt="Kouprey wild ox cutout">
+          </div>
+        </div>
+
+        <!-- Right: Large Readable Cards -->
+        <div class="info-stack" style="gap:24px;">
+          <div>
+            <div class="section-pill anim-fade-down" data-anim="fade-down">1. General Information · Symbols</div>
+            <h2 class="slide-title-hero anim-curtain-up" data-anim="curtain-up" style="font-size:80px;">
+              Flag &amp; National<br>
+              <span class="title-accent-wrap">
+                <span class="gold-foil">Animal</span>
+                <svg class="title-brush-svg anim-path-draw" viewBox="0 0 280 22" preserveAspectRatio="none">
+                  <path d="M4 14 Q95 2 185 12 T276 8" fill="none" stroke="#f5cb5c" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h2>
+          </div>
+
+          <div class="info-stack anim-stagger-list" data-anim="stagger-list" style="gap:24px;margin-top:8px;">
+            <div class="cambodia-card">
+              <div class="info-label">Flag</div>
+              <div class="info-desc" style="font-size:32px;">
+                Blue and red, with Angkor Wat in the middle. It shows the country's history and the king.
+              </div>
+            </div>
+
+            <div class="cambodia-card-dark">
+              <div class="info-label">National animal</div>
+              <div class="info-desc" style="font-size:32px;">
+                Kouprey (wild ox), a rare animal that is a symbol of strength.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-header"><span>1. General Information · Symbols</span><span>Kingdom of Cambodia</span></div>
+    <div class="deck-footer"><span>National Flag · Kouprey (Wild Ox)</span><span class="slide-number" data-current="3" data-total="7"></span></div>
+  </section>
+
+
+  <!-- ==================== SLIDE 4: 2. GEOGRAPHY ==================== -->
+  <section class="slide" data-title="2. Geography">
+    <img class="bg-photo slow-pan" src="images/mekong_landscape.jpg" alt="Mekong River landscape">
+    <div class="bg-grad bg-grad-mekong"></div>
+    <div class="bg-texture"></div>
+
+    <div class="morph-sun-orb" data-morph-id="sun-orb" style="width:500px;height:500px;left:50%;top:16px;"></div>
+    <div class="morph-ribbon" data-morph-id="rice-ribbon" style="width:680px;height:80px;right:-60px;bottom:90px;transform:rotate(-5deg);"></div>
+
+    <div class="slide-content-wrap">
+      <div class="split-layout">
+        <!-- Left: Large Geography Facts -->
+        <div class="info-stack" style="gap:22px;">
+          <div>
+            <div class="section-pill anim-fade-down" data-anim="fade-down">Part 02</div>
+            <h2 class="slide-title-hero anim-curtain-up" data-anim="curtain-up" style="font-size:88px;">
+              2. <span class="title-accent-wrap">
+                <span class="gold-foil">Geography</span>
+                <svg class="title-brush-svg anim-path-draw" viewBox="0 0 380 22" preserveAspectRatio="none">
+                  <path d="M4 14 Q120 2 250 12 T376 8" fill="none" stroke="#f5cb5c" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h2>
+          </div>
+
+          <div class="info-stack anim-stagger-list" data-anim="stagger-list" style="gap:22px;margin-top:8px;">
+            <div class="cambodia-card">
+              <div class="info-label">Total area</div>
+              <div class="stat-mega"><span class="counter" data-to="181035">181,035</span></div>
+              <div class="info-value" style="font-size:34px;margin-top:6px;">square kilometers.</div>
+            </div>
+
+            <div class="cambodia-card-dark">
+              <div class="info-label">Location</div>
+              <div class="info-desc" style="font-size:32px;">
+                In Southeast Asia, next to Thailand, Laos, and Vietnam, in the Mekong area.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Full-Area 4-Image Collage -->
+        <div class="collage-stage">
+          <!-- Image 1: Large Torn ASEAN Map -->
+          <div class="collage-item torn-scrap anim-fade-left" data-anim="fade-left"
+               style="position:absolute;left:-10px;top:14px;width:540px;transform:rotate(-2.5deg);z-index:4;">
+            <div class="washi-tape green" style="top:-14px;left:185px;transform:rotate(4deg);"></div>
+            <img src="images/torn/map_asean_torn.png" alt="Cambodia in Southeast Asia map">
+            <div class="map-pin-pulse" style="left:19.5%;top:41.5%;" title="Cambodia"></div>
+          </div>
+
+          <!-- Image 2: Large Morphing Mekong Boat Blob -->
+          <div class="collage-item morph-blob-frame anim-zoom-pop" data-anim="zoom-pop"
+               style="position:absolute;right:-8px;top:24px;width:490px;height:430px;z-index:5;">
+            <img src="images/mekong_river.jpg" alt="Mekong River Cambodia">
+          </div>
+
+          <!-- Image 3: Large AI-Separated Stilt Houses -->
+          <div class="collage-item torn-cutout float-gentle anim-rise-in" data-anim="rise-in"
+               style="position:absolute;left:10px;bottom:0;width:820px;--rot:1deg;z-index:7;">
+            <img src="images/torn/stilt_house_torn.png" alt="Cambodian wooden stilt houses cutout">
+          </div>
+
+          <!-- Image 4: Large Kampong Phlouk Scrap -->
+          <div class="collage-item torn-scrap anim-parallax-tilt anim-fade-up" data-anim="fade-up"
+               style="position:absolute;right:-14px;bottom:145px;width:400px;transform:rotate(6deg);z-index:6;">
+            <div class="washi-tape" style="top:-12px;right:48px;transform:rotate(-12deg);"></div>
+            <img src="images/torn/kampong_phlouk_torn.png" alt="Houses on water in Kampong Phlouk">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-header"><span>2. Geography</span><span>Kingdom of Cambodia</span></div>
+    <div class="deck-footer"><span>181,035 km² · Southeast Asia · Mekong Area</span><span class="slide-number" data-current="4" data-total="7"></span></div>
+  </section>
+
+
+  <!-- ==================== SLIDE 5: 3. HOLIDAYS ==================== -->
+  <section class="slide" data-title="3. Holidays">
+    <img class="bg-photo slow-pan" src="images/khmer_new_year_1.jpg" alt="Khmer New Year celebration">
+    <div class="bg-grad bg-grad-festival"></div>
+    <div class="bg-texture"></div>
+
+    <div class="morph-sun-orb" data-morph-id="sun-orb" style="width:520px;height:520px;right:160px;top:40px;"></div>
+    <div class="morph-ribbon" data-morph-id="rice-ribbon" style="width:580px;height:76px;left:54px;bottom:68px;transform:rotate(1.5deg);"></div>
+
+    <!-- Giant Text Behind King Norodom Sihamoni ("chữ chìm sau người") -->
+    <div class="behind-text gold-tint anim-curtain-up" data-anim="curtain-up"
+         style="font-size:200px;left:510px;bottom:145px;line-height:0.86;">
+      MAY<br>14
+    </div>
+
+    <div class="slide-content-wrap">
+      <div class="split-layout text-right">
+        <!-- Left: Large 4-Image Collage -->
+        <div class="collage-stage">
+          <!-- Image 1: Large AI-Separated Royal Palace -->
+          <div class="collage-item torn-cutout anim-perspective-zoom" data-anim="perspective-zoom"
+               style="position:absolute;left:-12px;top:0;width:580px;transform:rotate(-2deg);z-index:3;">
+            <img src="images/torn/palace_phnom_penh_torn.png" alt="Royal Palace Cambodia cutout">
+          </div>
+
+          <!-- Image 2: Large Polaroid Khmer New Year -->
+          <div class="collage-item polaroid-card anim-card-flip-3d" data-anim="card-flip-3d"
+               style="position:absolute;left:-6px;bottom:10px;width:460px;transform:rotate(-4.5deg);z-index:6;">
+            <div class="washi-tape terracotta" style="top:-15px;left:155px;transform:rotate(5deg);"></div>
+            <img src="images/khmer_new_year_1.jpg" alt="Khmer New Year" style="height:305px;">
+            <div class="polaroid-cap">Choul Chnam Thmey · April</div>
+          </div>
+
+          <!-- Image 3: Large Torn Khmer New Year Celebrants -->
+          <div class="collage-item torn-scrap anim-fade-up" data-anim="fade-up"
+               style="position:absolute;right:0;top:210px;width:500px;transform:rotate(3.5deg);z-index:4;">
+            <div class="washi-tape" style="top:-14px;right:56px;transform:rotate(-11deg);"></div>
+            <img src="images/torn/khmer_new_year_2_torn.png" alt="Traditional celebration in Cambodia">
+          </div>
+
+          <!-- Image 4: Large AI-Separated King in FRONT of MAY 14 -->
+          <div class="collage-item anim-rise-in" data-anim="rise-in"
+               style="position:absolute;right:8px;bottom:-58px;width:435px;z-index:8;">
+            <img src="images/cutouts/king_cutout.png" alt="King Norodom Sihamoni cutout" style="filter:drop-shadow(0 24px 44px rgba(14,7,1,0.68));">
+          </div>
+        </div>
+
+        <!-- Right: Large Readable Holiday Cards -->
+        <div class="info-stack" style="gap:24px;">
+          <div>
+            <div class="section-pill anim-fade-down" data-anim="fade-down">Part 03</div>
+            <h2 class="slide-title-hero anim-curtain-up" data-anim="curtain-up" style="font-size:88px;">
+              3. <span class="title-accent-wrap">
+                <span class="gold-foil">Holidays</span>
+                <svg class="title-brush-svg anim-path-draw" viewBox="0 0 340 22" preserveAspectRatio="none">
+                  <path d="M4 14 Q110 2 225 12 T336 8" fill="none" stroke="#f5cb5c" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h2>
+          </div>
+
+          <div class="info-stack anim-stagger-list" data-anim="stagger-list" style="gap:24px;margin-top:8px;">
+            <div class="cambodia-card">
+              <div class="info-label">Choul Chnam Thmey (Khmer New Year)</div>
+              <div class="info-desc" style="font-size:30px;">
+                Celebrated in April to welcome the traditional new year and wish for good luck.
+              </div>
+            </div>
+
+            <div class="cambodia-card-dark">
+              <div class="info-label">King's Birthday</div>
+              <div class="info-desc" style="font-size:30px;">
+                Celebrated on May 14 to show love and respect for the king.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-header"><span>3. Holidays</span><span>Kingdom of Cambodia</span></div>
+    <div class="deck-footer"><span>Choul Chnam Thmey · King's Birthday</span><span class="slide-number" data-current="5" data-total="7"></span></div>
+  </section>
+
+
+  <!-- ==================== SLIDE 6: 4. PEOPLE ==================== -->
+  <section class="slide" data-title="4. People">
+    <img class="bg-photo slow-pan" src="images/farmers_planting.jpg" alt="Cambodian rice farmers">
+    <div class="bg-grad bg-grad-people"></div>
+    <div class="bg-texture"></div>
+
+    <div class="morph-sun-orb" data-morph-id="sun-orb" style="width:560px;height:560px;left:48%;top:12%;"></div>
+    <div class="morph-ribbon" data-morph-id="rice-ribbon" style="width:660px;height:80px;right:54px;bottom:64px;transform:rotate(-2deg);"></div>
+
+    <!-- Giant Text Behind Farmer ("chữ chìm sau người") -->
+    <div class="behind-text gold-tint anim-curtain-up" data-anim="curtain-up"
+         style="font-size:245px;right:54px;top:62px;text-align:right;line-height:0.86;">
+      17M<br>PEOPLE
+    </div>
+
+    <!-- Heroic Tall AI-Separated Rice Farmer -->
+    <img class="subject-front anim-rise-in" data-anim="rise-in"
+         src="images/cutouts/farmer_cutout.png"
+         alt="Cambodian rice farmer"
+         style="height:910px;width:auto;right:330px;bottom:0;">
+
+    <div class="behind-text-echo" style="font-size:245px;right:54px;top:62px;text-align:right;line-height:0.86;opacity:0.16;">
+      17M<br>PEOPLE
+    </div>
+
+    <div class="slide-content-wrap">
+      <div class="split-layout">
+        <!-- Left: Large People Cards -->
+        <div class="info-stack" style="gap:16px;">
+          <div>
+            <div class="section-pill anim-fade-down" data-anim="fade-down">Part 04</div>
+            <h2 class="slide-title-hero anim-curtain-up" data-anim="curtain-up" style="font-size:84px;">
+              4. <span class="title-accent-wrap">
+                <span class="gold-foil">People</span>
+                <svg class="title-brush-svg anim-path-draw" viewBox="0 0 280 22" preserveAspectRatio="none">
+                  <path d="M4 14 Q95 2 185 12 T276 8" fill="none" stroke="#f5cb5c" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h2>
+          </div>
+
+          <div class="grid g2 anim-stagger-list" data-anim="stagger-list" style="gap:16px;">
+            <div class="cambodia-card" style="padding:20px 24px;">
+              <div class="info-label">Population</div>
+              <div class="info-value" style="font-size:31px;">About 17 million people.</div>
+            </div>
+            <div class="cambodia-card" style="padding:20px 24px;">
+              <div class="info-label">Nationality</div>
+              <div class="info-value" style="font-size:31px;">Cambodian.</div>
+            </div>
+          </div>
+
+          <div class="cambodia-card anim-fade-up" data-anim="fade-up" style="padding:20px 26px;">
+            <div class="info-label">Languages</div>
+            <div class="info-value" style="font-size:32px;">Khmer is the official language.</div>
+          </div>
+
+          <div class="cambodia-card-dark anim-fade-up" data-anim="fade-up" style="padding:22px 26px;">
+            <div class="info-label">Religions</div>
+            <div class="info-desc" style="font-size:28px;">
+              Most people follow Buddhism, and it is a big part of their daily life and culture.
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Large Supporting Collage Around Farmer -->
+        <div class="collage-stage">
+          <!-- Image 1: Large AI-Separated Monks Cutout -->
+          <div class="collage-item torn-cutout float-gentle anim-zoom-pop" data-anim="zoom-pop"
+               style="position:absolute;right:-16px;bottom:8px;width:390px;--rot:2deg;z-index:7;">
+            <img src="images/torn/monks_steps_torn.png" alt="Cambodian Buddhist monks cutout">
+          </div>
+
+          <!-- Image 2: Large Torn Monks at Angkor Wat -->
+          <div class="collage-item torn-scrap anim-fade-left" data-anim="fade-left"
+               style="position:absolute;right:-12px;top:375px;width:410px;transform:rotate(-3.5deg);z-index:5;">
+            <div class="washi-tape green" style="top:-13px;left:130px;transform:rotate(7deg);"></div>
+            <img src="images/torn/monks_angkor_torn.png" alt="Monks at Angkor Wat">
+          </div>
+
+          <!-- Image 3: Large Stamp Buddhist Temple (tucked cleanly bottom-left of farmer) -->
+          <div class="collage-item stamp-frame anim-parallax-tilt anim-fade-down" data-anim="fade-down"
+               style="position:absolute;left:-20px;bottom:14px;width:330px;height:215px;transform:rotate(-4.5deg);z-index:8;">
+            <img src="images/buddhist_temple.jpg" alt="Cambodian Buddhist temple">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-header"><span>4. People</span><span>Kingdom of Cambodia</span></div>
+    <div class="deck-footer"><span>17 Million · Cambodian · Khmer · Buddhism</span><span class="slide-number" data-current="6" data-total="7"></span></div>
+  </section>
+
+
+  <!-- ==================== SLIDE 7: THANK YOU ==================== -->
+  <section class="slide" data-title="Thank You">
+    <img class="bg-photo slow-pan" src="images/bg_rice_harvest.jpg" alt="Cambodian golden rice harvest">
+    <div class="bg-grad bg-grad-harvest"></div>
+    <div class="bg-texture"></div>
+
+    <div data-fx="sparkle-trail" style="position:absolute;inset:0;z-index:1;pointer-events:none;"></div>
+
+    <div class="morph-sun-orb" data-morph-id="sun-orb" style="width:720px;height:720px;left:50%;top:48%;transform:translate(-50%,-50%);"></div>
+    <div class="morph-ribbon" data-morph-id="rice-ribbon" style="width:820px;height:90px;left:50%;bottom:80px;transform:translateX(-50%);"></div>
+
+    <!-- Giant Dimensional Text Behind Harvest Farmer ("chữ chìm sau người") -->
+    <div class="behind-text gold-tint anim-curtain-up" data-anim="curtain-up"
+         style="font-size:260px;left:0;right:0;top:155px;text-align:center;line-height:0.88;">
+      THANK<br>YOU
+    </div>
+
+    <img class="subject-front anim-rise-in" data-anim="rise-in"
+         src="images/cutouts/harvest_farmer_cutout.png"
+         alt="Cambodian farmer harvesting golden rice"
+         style="height:955px;width:auto;left:53%;bottom:0;transform:translateX(-50%);">
+
+    <div class="behind-text-echo" style="font-size:260px;left:0;right:0;top:155px;text-align:center;line-height:0.88;opacity:0.15;">
+      THANK<br>YOU
+    </div>
+
+    <!-- Large Balanced Corner Torn-Paper Scraps -->
+    <div class="collage-item torn-scrap anim-fade-right" data-anim="fade-right"
+         style="position:absolute;left:38px;top:48px;width:390px;transform:rotate(-5deg);z-index:5;">
+      <div class="washi-tape" style="top:-14px;left:48px;transform:rotate(-10deg);"></div>
+      <img src="images/torn/angkor_sunrise_torn.png" alt="Angkor Wat sunrise">
+    </div>
+
+    <div class="collage-item torn-scrap anim-fade-left" data-anim="fade-left"
+         style="position:absolute;right:38px;top:48px;width:390px;transform:rotate(5deg);z-index:5;">
+      <div class="washi-tape green" style="top:-14px;right:48px;transform:rotate(10deg);"></div>
+      <img src="images/torn/rice_golden_torn.png" alt="Golden rice paddies">
+    </div>
+
+    <div class="collage-item torn-scrap anim-zoom-pop" data-anim="zoom-pop"
+         style="position:absolute;left:64px;bottom:76px;width:360px;transform:rotate(4deg);z-index:6;">
+      <img src="images/torn/flag_torn.png" alt="Flag of Cambodia">
+    </div>
+
+    <div class="collage-item torn-cutout float-gentle anim-zoom-pop" data-anim="zoom-pop"
+         style="position:absolute;right:54px;bottom:64px;width:450px;--rot:-3deg;z-index:6;">
+      <img src="images/torn/kouprey_torn.png" alt="Kouprey wild ox">
+    </div>
+
+    <!-- Large High-Impact Thank You Pill -->
+    <div class="slide-content-wrap" style="justify-content:flex-end;align-items:center;padding-bottom:68px;">
+      <div class="cambodia-card anim-fade-up" data-anim="fade-up" style="text-align:center;padding:24px 60px;border-radius:999px;border-left:1.5px solid rgba(232,186,86,0.68);">
+        <div class="info-value" style="font-size:48px;font-family:'Playfair Display',Georgia,serif;">Thank you for listening!</div>
+        <div class="info-label" style="margin-top:6px;margin-bottom:0;font-size:17px;">Kingdom of Cambodia · English 11</div>
+      </div>
+    </div>
+
+    <div class="deck-header"><span>Kingdom of Cambodia</span><span>English 11</span></div>
+    <div class="deck-footer"><span>Presentation Complete</span><span class="slide-number" data-current="7" data-total="7"></span></div>
+  </section>
+
+  <!-- Interactive Navigation Pills -->
+  <div class="deck-nav-pills">
+    <button class="deck-nav-btn" data-nav="prev" title="Previous Slide (←)">← Prev</button>
+    <span class="slide-number" data-current="1" data-total="7" style="color:#f8e7b8;font-size:13px;font-weight:700;padding:0 6px;"></span>
+    <button class="deck-nav-btn" data-nav="next" title="Next Slide (→)">Next →</button>
+    <button class="deck-nav-btn" data-nav="overview" title="Overview Grid (O)">☷ Grid</button>
+  </div>
+
+</div>
+<script src="assets/runtime.js"></script>
+<script src="assets/animations/fx-runtime.js"></script>
+</body>
+</html>
